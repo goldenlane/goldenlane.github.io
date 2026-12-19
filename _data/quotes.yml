@@ -82,11 +82,6 @@
   book_title: "Csillagok szikrái"
   book_permalink: "/konyvek/napnak-fenye/csillagok-szikrai"
   preview_permalink: "/konyvek/napnak-fenye/csillagok-szikrai/beleolvaso"
-- id: csillagok-szikrai-009
-  text: "Hova menjek haza? Én ezen az egész Földön teljesen itthon vagyok!"
-  book_title: "Csillagok szikrái"
-  book_permalink: "/konyvek/napnak-fenye/csillagok-szikrai"
-  preview_permalink: "/konyvek/napnak-fenye/csillagok-szikrai/beleolvaso"
 - id: csillagok-szikrai-010
   text: |-
     – Kérsz egy teát?
@@ -177,7 +172,7 @@
   book_permalink: "/konyvek/farkastestver/farkastestver"
   preview_permalink: "/konyvek/farkastestver/farkastestver/beleolvaso"
 - id: farkastestver-003
-  text: "…az én erőm a misztikumban, a csodában, a nagy semmiben leledzik; Holdtestvér őrzi ezüst mosolyában, farkasok éjféli vonyításában feszül…"
+  text: "…az én erőm valahol a misztikumban, a csodában, a nagy semmiben leledzik; Holdtestvér őrzi ezüst mosolyában, farkasok éjféli vonyításában feszül…"
   book_title: "Farkastestvér"
   book_permalink: "/konyvek/farkastestver/farkastestver"
   preview_permalink: "/konyvek/farkastestver/farkastestver/beleolvaso"
@@ -233,11 +228,6 @@
   preview_permalink: "/konyvek/napnak-fenye/holdnak-arnyeka/beleolvaso"
 - id: holdnak-arnyeka-008
   text: "Nem, ez egy hivatalnok, az államot képviseli, nem lehet csak úgy megölni! Egy tiszttel szemben udvariasan kell viselkedni, akkor is, ha a szekrényben tartja a rangjelzését."
-  book_title: "Holdnak árnyéka"
-  book_permalink: "/konyvek/napnak-fenye/holdnak-arnyeka"
-  preview_permalink: "/konyvek/napnak-fenye/holdnak-arnyeka/beleolvaso"
-- id: holdnak-arnyeka-009
-  text: "Nem te hallucinálsz engem, hanem én téged!"
   book_title: "Holdnak árnyéka"
   book_permalink: "/konyvek/napnak-fenye/holdnak-arnyeka"
   preview_permalink: "/konyvek/napnak-fenye/holdnak-arnyeka/beleolvaso"
@@ -314,13 +304,13 @@
   preview_permalink: "/konyvek/napnak-fenye/holdnak-arnyeka/beleolvaso"
 - id: isteni-balhe-001
   text: |-
-    – Aludnék – jegyzem meg célzatosan.
+    – Aludnék – jegyzem meg, célzatosan.
     – Én is, csak nyom ez a vacak – int körbe, egy laza mozdulatban összefogva a világmindenséget.
   book_title: "Isteni balhé"
   book_permalink: "/konyvek/isteni-balhe/isteni-balhe"
   preview_permalink: "/konyvek/isteni-balhe/isteni-balhe/beleolvaso"
 - id: isteni-balhe-002
-  text: "Az eddigi verekedők átmennek békésen beszélgető piaci árusokba, a háttérben egy rablógyilkos megpróbál úgy tenni, minta csak körömpiszkáláshoz vette volna elő félméteres kését, másoknak most jut eszébe, hogy milyen sok fontos dolguk van, és mennyire messze."
+  text: "Az eddigi verekedők átmennek békésen beszélgető piaci árusokba, a háttérben egy rablógyilkos megpróbál úgy tenni, mintha csak körömpiszkáláshoz vette volna elő félméteres kését, másoknak most jut eszébe, hogy milyen sok fontos dolguk van, és mennyire messze."
   book_title: "Isteni balhé"
   book_permalink: "/konyvek/isteni-balhe/isteni-balhe"
   preview_permalink: "/konyvek/isteni-balhe/isteni-balhe/beleolvaso"
@@ -364,7 +354,7 @@
   book_permalink: "/konyvek/napnak-fenye/napnak-fenye"
   preview_permalink: "/konyvek/napnak-fenye/napnak-fenye/beleolvaso"
 - id: napnak-fenye-005
-  text: "Ezerszer megmondtam, ha téged véletlenül lelő egy merénylő, én hamarabb utasítom el a trónt, mint ahogy a holttested elterül a padlón!"
+  text: "Ezerszer megmondtam, ha téged véletlenül lelő egy merénylő, én hamarabb utasítom el a trónt, mint ahogy a holttested elterül a padlón."
   book_title: "Napnak fénye"
   book_permalink: "/konyvek/napnak-fenye/napnak-fenye"
   preview_permalink: "/konyvek/napnak-fenye/napnak-fenye/beleolvaso"
@@ -478,7 +468,7 @@
   book_permalink: "/konyvek/ejfel"
   preview_permalink: "/konyvek/ejfel/beleolvaso"
 - id: ejfel-004
-  text: "Tudom, hogyha nem figyelek oda, akkor állandóan elfelejtek lélegezni, pislogni pedig határozottan nem szeretek. Minek akár egy pillanatot is elveszteni a világból?"
+  text: "Tudom, hogyha nem figyelek oda állandóan elfelejtek lélegezni, pislogni pedig határozottan nem szeretek. Minek akár egy pillanatot is elveszteni a világból?"
   book_title: "Éjfél"
   book_permalink: "/konyvek/ejfel"
   preview_permalink: "/konyvek/ejfel/beleolvaso"
@@ -498,11 +488,6 @@
   preview_permalink: "/konyvek/ejfel/beleolvaso"
 - id: ejfel-007
   text: "Minden történet végén egy sírkő áll. A kérdés csak az, hogy kié."
-  book_title: "Éjfél"
-  book_permalink: "/konyvek/ejfel"
-  preview_permalink: "/konyvek/ejfel/beleolvaso"
-- id: ejfel-008
-  text: "Tán meghökkentő, ám mindösszesen csak három vámpírt ismerek."
   book_title: "Éjfél"
   book_permalink: "/konyvek/ejfel"
   preview_permalink: "/konyvek/ejfel/beleolvaso"
