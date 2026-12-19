@@ -159,3 +159,14 @@ Az adatfájl szerkesztése és a helyi build nem publikál. Ennél a fejlesztés
 minden módosítás helyben marad: commit csak külön kifejezett kérésre készülhet
 a feature ágon; push, PR és éles deploy nem része a munkának. A GitHub-élesítést
 és a végső merge-et külön, a felhasználó intézi.
+
+## A mobilalkalmazás napi idézete
+
+Az alkalmazás az `/idezetnaptar.json` oldalt olvassa. A `_data/quote_calendar.yml` mondja meg, melyik napon melyik idézet jár; minden telefon ugyanazt kapja. A módosítás a `main` ágba olvasztás után él.
+
+- Hosszabbítás: `node handoff/naptar.cjs --meddig 2028-12-31`. A már beosztott napok nem változnak.
+- Új idézetek felvétele vagy törlése után: `node handoff/naptar.cjs --ettol 2027-03-01 --meddig 2027-12-31`. A megadott naptól újraosztja a naptárt, az új idézetekkel az elején. Jövőbeli napot adj meg.
+- Kézi nap: írd át a sort, és tedd a végére a `# fix` jelölést, például `"2027-12-24": herceg-josnoje-001 # fix`. Az újraosztás ezt nem írja felül.
+- Ellenőrzés: `node handoff/naptar.cjs --check` és `node handoff/tests/naptar.test.cjs`.
+
+Az `/idezetek.json` a korábbi alkalmazásváltozat miatt marad meg.
