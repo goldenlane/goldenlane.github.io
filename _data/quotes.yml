@@ -246,14 +246,6 @@
   book_title: "Holdnak árnyéka"
   book_permalink: "/konyvek/napnak-fenye/holdnak-arnyeka"
   preview_permalink: "/konyvek/napnak-fenye/holdnak-arnyeka/beleolvaso"
-- id: holdnak-arnyeka-013
-  text: |-
-    …ült le a sarkaira a lány a betonfal mellett, szemben a halottal, és önkéntelen, megszokott mozdulattal letörölte a vért a botjától.
-    – Mi bajuk a franciáknak a németekkel?
-    – Fogalmam sincs – vont vállat Sid…
-  book_title: "Holdnak árnyéka"
-  book_permalink: "/konyvek/napnak-fenye/holdnak-arnyeka"
-  preview_permalink: "/konyvek/napnak-fenye/holdnak-arnyeka/beleolvaso"
 - id: holdnak-arnyeka-014
   text: "Minden ajánlat annyit ér, mint aki teszi! Neked többet nem hiszek."
   book_title: "Holdnak árnyéka"
@@ -491,3 +483,326 @@
   book_title: "Éjfél"
   book_permalink: "/konyvek/ejfel"
   preview_permalink: "/konyvek/ejfel/beleolvaso"
+- id: varosi-tortenet-001
+  text: "Nem a pajzs a lényeg, hanem a kar, ami tartja!"
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-002
+  text: "Hidd el, nem bölcs dolog belekeveredni a politikába, az a legmocskosabb játszma mind közül."
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-003
+  text: "Nagy a verseny a szekta-piacon, lassan több az isten a Városban, mint a szemeteskocsi, pedig az utóbbiakra nagyobb szükség lenne."
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-004
+  text: "Mi bent egy Ammonius nevű embert keresünk, miközben titokban hörcsögöt áldozunk egy nem be-, hanem kitiltott aegyptusi istennőnek. Jól vettem le?"
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-005
+  text: |-
+    – És utána?
+    – Élünk. Amíg meg nem halunk.
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-006
+  text: "Ha muszáj, nyilván meghalok érted, de házasságra nem veszel rá!"
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-007
+  text: "Patrícius leány nem kapdos férfiak madárkája után!"
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-008
+  text: "Erre feltenném az anyám életét. Már ha esetleg még él."
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-009
+  text: "– Ugyan, barátom, ne idegeskedj! – veregette meg barátságosan a házigazda vállát. – A hullák nem szaladnak el, nem félnek a magánytól, és nem bánják, ha egy hordóban kell végigdekkolniuk pár órácskát! Nyugodtan magukra lehet őket hagyni!"
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-010
+  text: "Ő úgy szokta mondani, ha a munkáját kérdezik, hogy elsőrangú ember, minden veszélyes feladatra. Ha valaki elvész, megtalálja, ha valami eltűnik, visszahozza, és ha közben fel kell pofozni néhány embert, akkor ezt is megteszi. Ha nem kell, akkor is."
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-011
+  text: |-
+    – Egy hulla rossz ómen a házban, ráadásul a szomszédasszony csontot vetett nekem, és az is tele volt baljós előjelekkel!
+    – És te bedőlsz mindenféle germán babonáknak? […]
+    Felejtsd el a csontokat, keress egy tisztességes béljóst…
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-012
+  text: |-
+    – Amit én adhatok, az olyan szégyenletesen kevés. Pár kopott ezüst, mi az a te tudásodhoz képest? A te munkádat nem lehet pénzzel megfizetni – tiltakozott azonnal a nő, ám az öreg orvos leintette.
+    – Hogy lehetsz ebben ilyen biztos, ha még sosem próbáltad?
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: idoben-001
+  text: "Zavaros életet élhet, ha azt sem tudja, ki suttogott már a fülébe és ki nem, és ezért ilyen kísérleteket kénytelen folytatni!"
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-002
+  text: "– Adódott egy szokatlan, elméleti jellegű problémám. Végig szeretném gondolni, és ehhez szükségem van egy komplett idiótára."
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-003
+  text: "És egyetértésben utálni valakit, ez tényleg jó alapja egy őszinte, igaz barátságnak!"
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-004
+  text: "Az emberi arcok annyira egyformák, ha már lefoszlott róluk a hús!"
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-005
+  text: |-
+    – El nem tudja képzelni, mekkora bajt csinált, úgyhogy most viselkedjen rendesen, és kövesse az utasításaimat, hátha még el tudjuk tussolni az egészet.
+    – Mik az utasításai?
+    – Nincs időm elmondani, találja ki őket!
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-006
+  text: |-
+    – Nem vagyok könnyű ember. Ha huzamosabban együtt kell dolgoznunk, akkor gyűlölni fog.
+    – Már most gyűlölöm!
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-007
+  text: "Meg kell csinálni. Végre kell hajtanunk Korinorisi Arh'hin tervét, aminek első lépése, hogy rájövünk, mi az."
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-008
+  text: "Sosem hazudok! A legtöbb, amit felhozhatsz ellenem, hogy igyekszem az igazságot a lehető legelőnyösebben és legérthetőbben megfogalmazni!"
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idon-kivul-001
+  text: |-
+    – Itt mindenki hülye rajtam kívül? – kérdezte felháborodottan, és az öccse megértő mosollyal bólogatott:
+    – Mi is szeretünk téged, Hara, így, ahogy vagy!
+  book_title: "Időn kívül"
+  book_permalink: /konyvek/josido/idon-kivul
+  preview_permalink: /konyvek/josido/idon-kivul
+- id: idon-kivul-002
+  text: "De ha él, hát él, ha pedig él, akkor játszik. Mert amíg nem hal meg, addig a játék megy tovább!"
+  book_title: "Időn kívül"
+  book_permalink: /konyvek/josido/idon-kivul
+  preview_permalink: /konyvek/josido/idon-kivul
+- id: idon-kivul-003
+  text: "– Senki sem fog magiszternek nézni! Mosolyogsz, ráadásul kedvesen!"
+  book_title: "Időn kívül"
+  book_permalink: /konyvek/josido/idon-kivul
+  preview_permalink: /konyvek/josido/idon-kivul
+- id: idon-kivul-004
+  text: "– Nem állítom, hogy a téma tökéletes szakértője lennék, de kizárt, hogy a női piperézkedés természetes része lehet egy elemi szintű, komplex pusztító varázslat!"
+  book_title: "Időn kívül"
+  book_permalink: /konyvek/josido/idon-kivul
+  preview_permalink: /konyvek/josido/idon-kivul
+- id: herceg-josnoje-003
+  text: "„Táncoltál a könyvtár körül”, ahogy sokkal később Kiria mondta, „mint tarka kolibri táncol a kék levegőégben a nektárral illatozó liliomvirág hófehér kelyhe körül, mérges marású, fekete darazsak között, halálos táncot”."
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-004
+  text: "…ám azt mégsem lehet elvárni valakitől, hogy normálisan viselkedjen, amikor csak hülyék veszik körül!"
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-005
+  text: "Én nem azért tanulok, hogy a gyakorlatban hasznosítsam!"
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-006
+  text: "– Kiben bízhatnék meg? Küldhetnék embereket, de semmi foganatja nem lenne, hisz mindenkit meg lehet vesztegetni, Arh’hin! Ha valamit el akarsz érni, magadnak kell cselekedned!"
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-007
+  text: |-
+    – Nem, erről szó sem lehet! Hatal, nem verekedhetsz, mint egy rabszolga, a vendégek mulattatására!
+    – Ha akarom, ezt is megtehetem, elég előkelő vagyok hozzá!
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-008
+  text: |-
+    – Biztos etikus a kivégzés ilyen módja? Már hogy nem sérti az elítélt emberi méltóságát, hogy fogadnak rá, illetve hogy nem törvényes hóhér kezétől hal meg?
+    – Arh’hin, ne beszélj ostobaságokat! – torkolt le a herceg. – Mi lehet nagyobb megtiszteltetés, mint hogy a saját kezemmel ölök meg valakit?
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-009
+  text: |-
+    – Tehát ezek a címek halálig tartanak?
+    – Addig, amíg az illető le nem mond, vagy el nem veszti a család bizalmát – magyarázta precízen Kiria, aztán picit elgondolkodott, félrehajtott fejjel, és végül rábólintott. – Azaz, jól mondod, ezek a címek pontosan halálig tartanak!
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-010
+  text: |-
+    – Na igen, próbálkozom, minden erőmmel, és… és nagyon sajnálom, hogy nem tudok segíteni. Pedig a könyvtár tényleg remek – mosolyodtam el, mint mindig, ha könyvek kerültek szóba.
+    – Nem töltesz ott túl sok időt?
+    – Á, napi tíz, tizenkét óra, az igazán semmiség!
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-011
+  text: |-
+    – Te… Te viccelsz, vagy őrült vagy?
+    – Korinorisban végeztem egyetemet – válaszoltam, és ha egyszer te is hasonló helyzetbe kerülsz, jó olvasóm, te is mondd nyugodtan ezt, Szithanban erre a kérdésre ez a helyes válasz.
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-012
+  text: "Ám egy kicsit még vártam, és ha szithan lennék, azt is hozzátenném, azért, mert „az istenek megbökték a könyökömet”, ami nagyjából azt fejezi ki, hogy csak."
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-013
+  text: |-
+    – Nem késtünk egy kicsit el? – kérdeztem zavartan.
+    – Természetesen késtünk – felelte Rassah szolgálatkészen.
+    – Ez nem nagy illetlenség?
+    – Nem, hölgyem, önök elég előkelőek, hogy késhessenek.
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-014
+  text: |-
+    – Ki vagy te, messziről jött idegen, ki szemrebbenés nélkül kacag bele a halál arcába, és nevetve dacol az istenekkel? – kérdezte remegő ajkakkal.
+    – Kultúrantropológus vagyok. Amolyan egyetemi ember.
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-015
+  text: "Záróvizsgázni csak egyszer záróvizsgázik a diák, sikeresen legalábbis csak egyszer, hát helyénvaló az ünneplés még a korinorisi erkölcsök szerint is."
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-016
+  text: "Szithanban vannak a világ legmegbízhatóbb bankjai, mindet erős mágikus pecsét őrzi!"
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-017
+  text: "Tuti, hogy ki tudod játszani a figyelmét. Ha meg nem, hát ne félj, bátyám biztosan közbenjár érted, hogy ne törjenek kerékbe, hanem csak lefejezzenek."
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-018
+  text: "[…] meg magam is elmeséltem pár egyetemi történetet, leginkább a vizsgákon esett kalandjaimat. Minden egyetemistának van egy marékra való ilyen története, melyek egy része arról szól, hogy milyen hülyék a professzorok, a másik részük meg arról, hogy milyen okosak a diákok."
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-019
+  text: "[…] aki előtt elzárva marad a könyvek világa, az nem élhet teljes életet […]"
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-020
+  text: "Ha az ember megbukik egy vizsgán, nem lehet mást tenni, mint kétszeres erővel tanulni a következőre."
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-021
+  text: "És miután ilyen remekül megbeszéltük, hogy gyújtogató hírébe hoznak, békésen megreggeliztünk."
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-022
+  text: "– Jaj, hát csak meg akartalak öletni! Már ez is baj? – csacsogta a gyönyörű nő."
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-023
+  text: "Az egészet egy Töfting nevű paraszt készítette, akit birkalopásért köröztek, ezért Mocsárvárba menekült, ahol fafaragó mesterként végül elismert városi polgár lett. Jellegzetes helyi sikersztori."
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-024
+  text: "– Ez… ez nem hangzik értelmesen – igyekeztem kinyögni legalább egy nyelvtanilag helyes mondatot, ha már érveket nem tudtam felsorakoztatni ezekkel a beteges fantazmagóriákkal szemben."
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: herceg-josnoje-025
+  text: "Kérlek, Kiria, én most ezzel az emberrel beszélgetek, ne csapkodd a földhöz a fejét, jó?"
+  book_title: "A herceg jósnője"
+  book_permalink: /konyvek/josido/a-herceg-josnoje
+  preview_permalink: /konyvek/josido/a-herceg-josnoje/beleolvaso
+- id: isteni-balhe-006
+  text: "Bizonyos, hogy kettőnk közül én vagyok a makacsabb. De ő az eszementebb!"
+  book_title: "Isteni balhé"
+  book_permalink: /konyvek/isteni-balhe/isteni-balhe
+  preview_permalink: /konyvek/isteni-balhe/isteni-balhe/beleolvaso
+- id: isteni-balhe-007
+  text: "A bátorság az az, ha valaki felméri a veszélyt, és tudatosan vállalja. Te nem vagy bátor. Te egyszerűen nem veszed észre, ha baj van. Ezt eszetlenségnek nevezik."
+  book_title: "Isteni balhé"
+  book_permalink: /konyvek/isteni-balhe/isteni-balhe
+  preview_permalink: /konyvek/isteni-balhe/isteni-balhe/beleolvaso
+- id: isteni-balhe-008
+  text: "Lehet, hogy a futás szégyen, de egy átgondolt, szervezett visszavonulás már helytállhat egy stratégiailag jól szervezett hadművelet szerves részeként is."
+  book_title: "Isteni balhé"
+  book_permalink: /konyvek/isteni-balhe/isteni-balhe
+  preview_permalink: /konyvek/isteni-balhe/isteni-balhe/beleolvaso
+- id: isteni-balhe-009
+  text: "Előveszem pallosomat, és megtámasztom a lábam előtt. Félelmetes, hogy mekkora nyomatékot tud adni az ember szavának egy alig másfél méteres, kétélű penge."
+  book_title: "Isteni balhé"
+  book_permalink: /konyvek/isteni-balhe/isteni-balhe
+  preview_permalink: /konyvek/isteni-balhe/isteni-balhe/beleolvaso
+- id: isteni-balhe-010
+  text: "Ez a ló ferde! És hullámzik is!"
+  book_title: "Isteni balhé"
+  book_permalink: /konyvek/isteni-balhe/isteni-balhe
+  preview_permalink: /konyvek/isteni-balhe/isteni-balhe/beleolvaso
+- id: isteni-balhe-011
+  text: "…az igaz út rögös és nehéz, de biztos lehetsz benne, hogy legalább nincs rajta nagy tömeg."
+  book_title: "Isteni balhé"
+  book_permalink: /konyvek/isteni-balhe/isteni-balhe
+  preview_permalink: /konyvek/isteni-balhe/isteni-balhe/beleolvaso
+- id: isteni-balhe-012
+  text: "Első szerelmem Lai volt, egy nálam alig idősebb pékinas. Mindig lopott nekem friss kalácsot, hát van ennél igazabb bizonyítéka az érzelmek őszinteségének?"
+  book_title: "Isteni balhé"
+  book_permalink: /konyvek/isteni-balhe/isteni-balhe
+  preview_permalink: /konyvek/isteni-balhe/isteni-balhe/beleolvaso
+- id: isteni-balhe-013
+  text: |-
+    – És milyen gyakran szoktál igazat mondani?
+    – Ó, izé, napjában többször is! – biztosítom, teljesen őszintén, bár kissé talán zavartan.
+  book_title: "Isteni balhé"
+  book_permalink: /konyvek/isteni-balhe/isteni-balhe
+  preview_permalink: /konyvek/isteni-balhe/isteni-balhe/beleolvaso
+- id: isteni-balhe-014
+  text: "Elég vagyonos vagyok ahhoz, hogy egy sárkányt is etethessek, ha úgy hozza a kedvem!"
+  book_title: "Isteni balhé"
+  book_permalink: /konyvek/isteni-balhe/isteni-balhe
+  preview_permalink: /konyvek/isteni-balhe/isteni-balhe/beleolvaso
+- id: isteni-balhe-015
+  text: "Van is szebb, mint édes kettesben sárkányt ölni?"
+  book_title: "Isteni balhé"
+  book_permalink: /konyvek/isteni-balhe/isteni-balhe
+  preview_permalink: /konyvek/isteni-balhe/isteni-balhe/beleolvaso
+- id: isteni-balhe-016
+  text: "Emlékszel Reelanra? Amikor az északiak csapatai már hónapok óta ostromolták a várat, egy kósza nyílvessző eltalálta a lábamat, elfogyott az élelem, és kitört a pestis? Akkor például mennyivel rosszabb volt."
+  book_title: "Isteni balhé"
+  book_permalink: /konyvek/isteni-balhe/isteni-balhe
+  preview_permalink: /konyvek/isteni-balhe/isteni-balhe/beleolvaso

@@ -81,8 +81,10 @@ is megjelenhet. JavaScript nélkül az első idézet és beleolvasója használh
    `preview_permalink` értékét a hozzá tartozó `_previews/*.md` fájlból másold.
    A könyvcím egyszerű szöveg; a könyv útvonala szerkesztői ellenőrzési adat.
    A „Beleolvasok” mindig az adott könyv létező belső beleolvasójára mutasson.
+   Ha a könyvnek nincs beleolvasója, a `preview_permalink` a könyv oldala legyen,
+   vagyis ugyanaz, mint a `book_permalink`.
    Vásárlási oldal és másik könyv részlete nem megfelelő. A linket ne az
-   idézetszövegből képezd. Beleolvasó nélküli könyvet még ne adj a listához.
+   idézetszövegből képezd.
 5. Kizárólag az öt mezőt használd: `id`, `text`, `book_title`, `book_permalink`,
    `preview_permalink`. Az idézetnek nem kell szerepelnie a beleolvasóban.
    A spoilerként vagy cselekményleírásként megjelölt idézeteket hagyd ki.
@@ -104,7 +106,7 @@ is megjelenhet. JavaScript nélkül az első idézet és beleolvasója használh
 
    A sortörések a megjelenítésben megmaradnak; az idézet szövege nem HTML-kód.
 7. Mentés után ellenőrizd: nincs üres szöveg vagy ismételt ID, a könyvcím és
-   mindkét útvonal helyes, a beleolvasó a megadott könyvhöz tartozik, a szöveg
+   mindkét útvonal helyes, a beleolvasó (ha van) a megadott könyvhöz tartozik, a szöveg
    nem üres és legfeljebb 1000 Unicode-karakter hosszú. Futtasd az idézetellenőrzést
    és a helyi buildet, majd böngészőben próbáld ki a
    váltást, a beleolvasó-linket és a mobilmenüt.
@@ -165,7 +167,7 @@ a feature ágon; push, PR és éles deploy nem része a munkának. A GitHub-éle
 Az alkalmazás az `/idezetnaptar.json` oldalt olvassa. A `_data/quote_calendar.yml` mondja meg, melyik napon melyik idézet jár; minden telefon ugyanazt kapja. A módosítás a `main` ágba olvasztás után él.
 
 - Hosszabbítás: `node handoff/naptar.cjs --meddig 2028-12-31`. A már beosztott napok nem változnak.
-- Új idézetek felvétele vagy törlése után: `node handoff/naptar.cjs --ettol 2027-03-01 --meddig 2027-12-31`. A megadott naptól újraosztja a naptárt, az új idézetekkel az elején. Jövőbeli napot adj meg.
+- Új idézetek felvétele vagy törlése után: `node handoff/naptar.cjs --ettol 2027-03-01 --meddig 2027-12-31`. A megadott naptól újraosztja a naptárt, az új idézetekkel az elején, a könyveket keverve: két egymást követő napra, ha lehet, nem jut ugyanaz a könyv. Jövőbeli napot adj meg.
 - Kézi nap: írd át a sort, és tedd a végére a `# fix` jelölést, például `"2027-12-24": herceg-josnoje-001 # fix`. Az újraosztás ezt nem írja felül.
 - Ellenőrzés: `node handoff/naptar.cjs --check` és `node handoff/tests/naptar.test.cjs`.
 

@@ -7,6 +7,8 @@ require 'rbconfig'
 root = ARGV[0] ? File.expand_path(ARGV[0]) : File.expand_path('../..', __dir__)
 validator = File.join(__dir__, 'validate-quotes.rb')
 original = YAML.safe_load_file(File.join(root, '_data/quotes.yml'))
+without_preview = original.find { |quote| quote['preview_permalink'] == quote['book_permalink'] }
+raise 'No quote from a book without preview' unless without_preview
 Dir.mktmpdir('quote-schema-', File.expand_path('..', __dir__)) do |temp|
   FileUtils.mkdir_p(File.join(temp, '_data'))
   %w[_books _previews].each { |dir| FileUtils.cp_r(File.join(root, dir), temp) }
@@ -16,7 +18,10 @@ Dir.mktmpdir('quote-schema-', File.expand_path('..', __dir__)) do |temp|
     'blank text' => [original.first.merge('text' => " \n "), false],
     'missing field' => [original.first.reject { |key, _| key == 'book_title' }, false],
     'wrong title' => [original.first.merge('book_title' => 'Wrong'), false],
-    'wrong preview pairing' => [original.first.merge('preview_permalink' => original[1]['preview_permalink']), false]
+    'wrong preview pairing' => [original.first.merge('preview_permalink' => original[1]['preview_permalink']), false],
+    'book page although a preview exists' => [original.first.merge('preview_permalink' => original.first['book_permalink']), false],
+    'book page when there is no preview' => [without_preview, true],
+    'missing preview page' => [without_preview.merge('preview_permalink' => "#{without_preview['book_permalink']}/beleolvaso"), false]
   }
   cases.each do |name, (record, expected)|
     File.write(File.join(temp, '_data/quotes.yml'), [record].to_yaml)
