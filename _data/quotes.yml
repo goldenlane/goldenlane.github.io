@@ -558,3 +558,48 @@
   book_title: "Városi történet"
   book_permalink: /konyvek/varosi-tortenet
   preview_permalink: /konyvek/varosi-tortenet
+- id: idoben-001
+  text: "Zavaros életet élhet, ha azt sem tudja, ki suttogott már a fülébe és ki nem, és ezért ilyen kísérleteket kénytelen folytatni!"
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-002
+  text: "– Adódott egy szokatlan, elméleti jellegű problémám. Végig szeretném gondolni, és ehhez szükségem van egy komplett idiótára"
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-003
+  text: "És egyetértésben utálni valakit, ez tényleg jó alapja egy őszinte, igaz barátságnak!"
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-004
+  text: "Az emberi arcok annyira egyformák, ha már lefoszlott róluk a hús!"
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-005
+  text: |-
+    – El nem tudja képzelni, mekkora bajt csinált, úgyhogy most viselkedjen rendesen, és kövesse az utasításaimat, hátha még el tudjuk tussolni az egészet.
+    – Mik az utasításai?
+    – Nincs időm elmondani, találja ki őket!
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-006
+  text: |-
+    – Nem vagyok könnyű ember. Ha huzamosabban együtt kell dolgoznunk, akkor gyűlölni fog.
+    – Már most gyűlölöm!
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-007
+  text: "Meg kell csinálni. Végre kell hajtanunk Korinorisi Arh'hin tervét, aminek első lépése, hogy rájövünk, mi az."
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
+- id: idoben-008
+  text: "Sosem hazudok! A legtöbb, amit felhozhatsz ellenem, hogy igyekszem az igazságot a lehető legelőnyösebben és legérthetőbben megfogalmazni!"
+  book_title: "Időben"
+  book_permalink: /konyvek/josido/idoben
+  preview_permalink: /konyvek/josido/idoben
