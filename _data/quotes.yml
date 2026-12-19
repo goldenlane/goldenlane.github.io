@@ -491,3 +491,70 @@
   book_title: "Éjfél"
   book_permalink: "/konyvek/ejfel"
   preview_permalink: "/konyvek/ejfel/beleolvaso"
+- id: varosi-tortenet-001
+  text: "Nem a pajzs a lényeg, hanem a kar, ami tartja!"
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-002
+  text: "Hidd el, nem bölcs dolog belekeveredni a politikába, az a legmocskosabb játszma mind közül."
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-003
+  text: "Nagy a verseny a szekta-piacon, lassan több az isten a Városban, mint a szemeteskocsi, pedig az utóbbiakra nagyobb szükség lenne."
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-004
+  text: "Mi bent egy Ammonius nevű embert keresünk, miközben titokban hörcsögöt áldozunk egy nem be-, hanem kitiltott aegyptusi istennőnek. Jól vettem le?"
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-005
+  text: |-
+    – És utána?
+    – Élünk. Amíg meg nem halunk.
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-006
+  text: "Ha muszáj, nyilván meghalok érted, de házasságra nem veszel rá!"
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-007
+  text: "Patrícius leány nem kapdos férfiak madárkája után!"
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-008
+  text: "Erre feltenném az anyám életét. Már ha esetleg még él"
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-009
+  text: "– Ugyan, barátom, ne idegeskedj! – veregette meg barátságosan a házigazda vállát. – A hullák nem szaladnak el, nem félnek a magánytól, és nem bánják, ha egy hordóban kell végigdekkolniuk pár órácskát! Nyugodtan magukra lehet őket hagyni!"
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-010
+  text: "Ő úgy szokta mondani, ha a munkáját kérdezik, hogy elsőrangú ember, minden veszélyes feladatra. Ha valaki elvész, megtalálja, ha valami eltűnik, visszahozza, és ha közben fel kell pofozni néhány embert, akkor ezt is megteszi. Ha nem kell, akkor is."
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-011
+  text: |-
+    – Egy hulla rossz ómen a házban, ráadásul a szomszédasszony csontot vetett nekem, és az is tele volt baljós előjelekkel!
+    – És te bedőlsz mindenféle germán babonáknak? […]
+    Felejtsd el a csontokat, keress egy tisztességes béljóst…
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet
+- id: varosi-tortenet-012
+  text: |-
+    – Amit én adhatok, az olyan szégyenletesen kevés. Pár kopott ezüst, mi az a te tudásodhoz képest? A te munkádat nem lehet pénzzel megfizetni – tiltakozott azonnal a nő, ám az öreg orvos leintette.
+    – Hogy lehetsz ebben ilyen biztos, ha még sosem próbáltad?
+  book_title: "Városi történet"
+  book_permalink: /konyvek/varosi-tortenet
+  preview_permalink: /konyvek/varosi-tortenet

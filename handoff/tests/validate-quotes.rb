@@ -23,9 +23,11 @@ previews = Dir[File.join(root, '_previews/*.md')].map { |p| [p, frontmatter(p)] 
 quotes.each do |quote|
   raise 'Empty text' if quote['text'].strip.empty?
   book = books.find { |_, data| data['permalink'] == quote['book_permalink'] }
-  preview = previews.find { |_, data| data['permalink'] == quote['preview_permalink'] }
-  raise "Missing book/preview: #{quote['id']}" unless book && preview
+  raise "Missing book: #{quote['id']}" unless book
   raise 'Title mismatch' unless book[1]['title'] == quote['book_title']
-  raise 'Preview mismatch' unless quote['preview_permalink'] == "#{quote['book_permalink']}/beleolvaso"
+  # A book without a preview links to its own page instead.
+  preview_path = "#{quote['book_permalink']}/beleolvaso"
+  has_preview = previews.any? { |_, data| data['permalink'] == preview_path }
+  raise "Preview mismatch: #{quote['id']}" unless quote['preview_permalink'] == (has_preview ? preview_path : quote['book_permalink'])
 end
 puts "PASS: #{quotes.length} records, unique IDs, five required fields, nonempty text, maximum 1000 Unicode characters, titles, book and preview permalinks and pairings."
