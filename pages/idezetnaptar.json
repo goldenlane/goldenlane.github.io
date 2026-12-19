@@ -1,0 +1,6 @@
+---
+layout: null
+permalink: /idezetnaptar.json
+sitemap: false
+---
+{"idezetek": {{ site.data.quotes | jsonify }}, "naptar": {{ site.data.quote_calendar | jsonify }}}
