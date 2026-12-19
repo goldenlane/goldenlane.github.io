@@ -603,3 +603,25 @@
   book_title: "Időben"
   book_permalink: /konyvek/josido/idoben
   preview_permalink: /konyvek/josido/idoben
+- id: idon-kivul-001
+  text: |-
+    – Itt mindenki hülye rajtam kívül? – kérdezte felháborodottan, és az öccse megértő mosollyal bólogatott:
+    – Mi is szeretünk téged, Hara, így ahogy vagy!
+  book_title: "Időn kívül"
+  book_permalink: /konyvek/josido/idon-kivul
+  preview_permalink: /konyvek/josido/idon-kivul
+- id: idon-kivul-002
+  text: "De ha él, hát él, ha pedig él, akkor játszik. Mert amíg nem hal meg, addig a játék megy tovább!"
+  book_title: "Időn kívül"
+  book_permalink: /konyvek/josido/idon-kivul
+  preview_permalink: /konyvek/josido/idon-kivul
+- id: idon-kivul-003
+  text: "– Senki sem fog magiszternek nézni! Mosolyogsz, ráadásul kedvesen!"
+  book_title: "Időn kívül"
+  book_permalink: /konyvek/josido/idon-kivul
+  preview_permalink: /konyvek/josido/idon-kivul
+- id: idon-kivul-004
+  text: "– Nem állítom, hogy a téma tökéletes szakértője lennék, de kizárt, hogy a női piperézkedés természetes része lehet egy elemi szintű, komplex pusztító varázslat!"
+  book_title: "Időn kívül"
+  book_permalink: /konyvek/josido/idon-kivul
+  preview_permalink: /konyvek/josido/idon-kivul
